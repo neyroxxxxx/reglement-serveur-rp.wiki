@@ -24,13 +24,10 @@ Notre objectif est de proposer une expérience RP stable, crédible et agréable
 
 📌 Accès rapide au règlement
 
-🔹 [📜 Règlement Général](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-G%C3%A9n%C3%A9ral)￼
-🔹 [🎭 Règlement RolePlay](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-RolePlay)￼
+🔹 [📜 Règlement Général](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-G%C3%A9n%C3%A9ral)
 🔹 [🚔 Règlement LSPD](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-LSPD)￼
 🔹 [🚑 Règlement EMS](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-EMS)￼
-🔹 [💼 Règlement Illégal](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-Ill%C3%A9gal)￼
-🔹 [⚖️ Sanctions](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/Sanctions)￼
-🔹 [📚 Lexique RP](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/Lexique-RP)￼
+🔹 [💼 Règlement Illégal](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-Ill%C3%A9gal)
 
 (Les liens fonctionneront dès que tu créeras les pages)
 
