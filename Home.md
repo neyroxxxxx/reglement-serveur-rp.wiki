@@ -29,7 +29,6 @@ Notre objectif est de proposer une expérience RP stable, crédible et agréable
 🔹 [🚑 Règlement EMS](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-EMS)￼
 🔹 [💼 Règlement Illégal](https://github.com/neyroxxxxx/reglement-serveur-rp/wiki/R%C3%A8glement-Ill%C3%A9gal)
 
-(Les liens fonctionneront dès que tu créeras les pages)
 
 ⸻
 
